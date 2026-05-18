@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 font-sans antialiased;
+  }
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-900 border border-gray-800 rounded-xl p-6;
+  }
+  .btn-primary {
+    @apply bg-leaf-600 hover:bg-leaf-500 text-white font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-gray-800 hover:bg-gray-700 text-gray-200 font-semibold px-4 py-2 rounded-lg transition-colors;
+  }
+  .badge-healthy {
+    @apply bg-leaf-900 text-leaf-300 text-xs font-semibold px-2 py-0.5 rounded-full;
+  }
+  .badge-low {
+    @apply bg-yellow-900 text-yellow-300 text-xs font-semibold px-2 py-0.5 rounded-full;
+  }
+  .badge-medium {
+    @apply bg-orange-900 text-orange-300 text-xs font-semibold px-2 py-0.5 rounded-full;
+  }
+  .badge-high {
+    @apply bg-red-900 text-red-300 text-xs font-semibold px-2 py-0.5 rounded-full;
+  }
+}
